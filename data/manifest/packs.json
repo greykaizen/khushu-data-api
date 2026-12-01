@@ -1,13 +1,13 @@
 {
- "version": "v2026.13",
- "user_version": 202613,
+ "version": "v2026.14",
+ "user_version": 202614,
  "pack_url_template": "https://github.com/greykaizen/khushu-data-api/releases/download/packs-{family}-{version}/{file}",
  "total_packs": 104,
- "total_bytes": 874713088,
+ "total_bytes": 885923840,
  "tier_bytes": {
-  "prebundle": 51437568,
+  "prebundle": 51474432,
   "first_run": 8343552,
-  "on_demand": 814931968
+  "on_demand": 826105856
  },
  "prebundle_ids": [
   "audio",
@@ -45,6 +45,7 @@
     "dua_items",
     "dua_posts",
     "dua_categories",
+    "dua_narrator_links",
     "article_categories",
     "article_items",
     "article_members",
@@ -84,9 +85,9 @@
     "reading_fts"
    ],
    "file": "content.db",
-   "bytes": 8368128,
-   "sha256": "aa4f9d7fd47da1ec2d21ead942eedf0db114130468ac10750c13006e84a68e4c",
-   "version": "v2026.13"
+   "bytes": 8404992,
+   "sha256": "bf2c8fbe4707b913bcbbc8c781bd7054dca0c48f4d2ebf74e197af5245dd9631",
+   "version": "v2026.14"
   },
   {
    "id": "hadith-abu_dawud",
@@ -113,8 +114,8 @@
     "abu_dawud_hadith_fts"
    ],
    "file": "hadith-abu_dawud.db",
-   "bytes": 26185728,
-   "sha256": "f6fb0ef28d013d5ddebafa843f98f20c8d798432177d18a2d94c6fb3ec772def",
+   "bytes": 27213824,
+   "sha256": "58b1ed7778d79c97d1686b3aac52eb5359330d36729eb9db2f4ac1b62c95e16a",
    "version": "v2026.11",
    "detail": {
     "collection": "abu_dawud"
@@ -145,8 +146,8 @@
     "bukhari_hadith_fts"
    ],
    "file": "hadith-bukhari.db",
-   "bytes": 41603072,
-   "sha256": "805db6fddcaa918643a36b4da48c29d35578ef953bb1d542819a76ffe519fe4a",
+   "bytes": 44638208,
+   "sha256": "f6bc90bd02ff0dc83db4f68d342d2244ff2b8636b12d8f9ebd911a3be1d4ec02",
    "version": "v2026.11",
    "detail": {
     "collection": "bukhari"
@@ -177,8 +178,8 @@
     "forty_hadith_fts"
    ],
    "file": "hadith-forty.db",
-   "bytes": 704512,
-   "sha256": "d6add44b0c06fbd4dcbbb68909171872b7702ee7cfaa71753bcfdb8cb8e6c778",
+   "bytes": 708608,
+   "sha256": "52411202a96c5ea28a645558975d9fc2387636d25206e4f5cc9b4066e092fd69",
    "version": "v2026.11",
    "detail": {
     "collection": "forty"
@@ -209,8 +210,8 @@
     "ibn_majah_hadith_fts"
    ],
    "file": "hadith-ibn_majah.db",
-   "bytes": 18862080,
-   "sha256": "dfe11ba94c8d93a652deabbd0188a940028dcf0decd2d68d97a406f9be2b85e9",
+   "bytes": 19755008,
+   "sha256": "bab41e62ca2b2ae8a9811f173a5daba1ebafb3c1055d4cd81f124a32640e4eab",
    "version": "v2026.11",
    "detail": {
     "collection": "ibn_majah"
@@ -241,8 +242,8 @@
     "malik_hadith_fts"
    ],
    "file": "hadith-malik.db",
-   "bytes": 9056256,
-   "sha256": "3dc8b5c038d32745c2d25159c9a49c5d2ba461c01c45532b8d24ad423f3c6a52",
+   "bytes": 9060352,
+   "sha256": "6dc98f55aac329b067bf546e957fc35da902a9670835298f441c5b912f08c887",
    "version": "v2026.11",
    "detail": {
     "collection": "malik"
@@ -273,8 +274,8 @@
     "muslim_hadith_fts"
    ],
    "file": "hadith-muslim.db",
-   "bytes": 35774464,
-   "sha256": "6e5cd0a9e00f655c1975f06d71b193aace8de22030659ab59e213adafab6a478",
+   "bytes": 37175296,
+   "sha256": "83422abdc60e17fe8e950c7a282dbecbb3a91b698515b2a064b49e5b08797891",
    "version": "v2026.11",
    "detail": {
     "collection": "muslim"
@@ -305,8 +306,8 @@
     "nasai_hadith_fts"
    ],
    "file": "hadith-nasai.db",
-   "bytes": 26746880,
-   "sha256": "c18ab4f5d27c028c342ca0f89c96c5e09d2d5bb8a91440cb25d4d91596ee36fc",
+   "bytes": 27848704,
+   "sha256": "df644de9eb69d435a46e02812506b9c82ef3f0f9fed579d12b1a6cb3f6620d6b",
    "version": "v2026.11",
    "detail": {
     "collection": "nasai"
@@ -337,8 +338,8 @@
     "riyadussalihin_hadith_fts"
    ],
    "file": "hadith-riyadussalihin.db",
-   "bytes": 7708672,
-   "sha256": "5bbc4f9c14c8fee9feea21f1e2c8cb85fa8d6355341f608a4f9fb264589570f1",
+   "bytes": 7712768,
+   "sha256": "bbb5571c5c82fb33ee361029cbf1699ccf2559385986d329f1471bee105cb59c",
    "version": "v2026.11",
    "detail": {
     "collection": "riyadussalihin"
@@ -350,12 +351,15 @@
    "origin_db": "khushu-hadith.db",
    "tier": "on_demand",
    "tables": [
-    "scholars"
+    "scholars",
+    "scholar_collection_counts"
    ],
-   "fts": [],
+   "fts": [
+    "scholars_fts"
+   ],
    "file": "hadith-scholars.db",
-   "bytes": 5718016,
-   "sha256": "0c32594b228968eb62bb41468bf93d1e433319051f77dd4b5ed91966e50acd72",
+   "bytes": 8658944,
+   "sha256": "791bbeed2b7603e74d967f7249784286ff78b53331a41b583e37c13bad63ab7b",
    "version": "v2026.11",
    "detail": {
     "component": "scholars"
@@ -386,8 +390,8 @@
     "tirmidhi_hadith_fts"
    ],
    "file": "hadith-tirmidhi.db",
-   "bytes": 24027136,
-   "sha256": "ee74c94ef0aad33ae67a23598d7d932680e28edc7b451d862267148ecb9a512f",
+   "bytes": 24788992,
+   "sha256": "89a569d35ff0e58a3ea664ba4952ee88c42ee14a410bebecbdc5914f814f5581",
    "version": "v2026.11",
    "detail": {
     "collection": "tirmidhi"

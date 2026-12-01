@@ -25,6 +25,7 @@ TAFSIR_MAP={"tafsir_books":"tafsir_books","tafsir_entries":"tafsir_entries"}
 WBW_MAP={"wbw_packs":"wbw_packs","wbw_words":"wbw_words"}
 ASSETS_MAP={"assets":"assets"}
 CONTENT_MAP={"duas":"dua_items","dua_posts":"dua_posts","dua_categories":"dua_categories",
+  "dua_narrator_links":"dua_narrator_links",
   "articles":"article_items","article_categories":"article_categories","article_members":"article_members",
   "names":"names_names","asma_packs":"names_packs","events":"calendar_events","event_packs":"calendar_packs",
   "event_localizations":"calendar_event_localizations","month_names":"calendar_month_names",
@@ -116,7 +117,9 @@ def build(only: str | None = None):
             nm={t:f"{coll}_{t}" for t in HADITH_TABLES}
             attach(c,f"{COLL_SRC[coll]}.db",nm,coll)
             fts_external_plain(c,f"{coll}_hadith_fts",f"{coll}_hadith_text","matn")
-        attach(c,"scholars.db",{"scholars":"scholars"},"scholars"); c.commit(); c.close()
+        attach(c,"scholars.db",{"scholars":"scholars","scholar_collection_counts":"scholar_collection_counts"},"scholars")
+        fts_external(c,"scholars_fts","scholars","id","short_name, full_name, arabic, kunya, city")
+        c.commit(); c.close()
     elif only in (None, "hadith"):
         print("   skip khushu-hadith (sources not built)")
     # 5) khushu-content

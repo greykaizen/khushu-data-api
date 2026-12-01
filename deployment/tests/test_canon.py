@@ -100,12 +100,45 @@ class NarratorTests(unittest.TestCase):
         out = bold_narrator("Muʿādh b. ʿAbdullāh, narrated from his father", "virtue")
         self.assertTrue(out.startswith("<b>Muʿādh b. ʿAbdullāh</b>, narrated"))
 
-    def test_does_not_touch_explanation_or_pronoun(self):
+    def test_leaves_explanation_without_honorific_or_with_pronoun_untouched(self):
         self.assertEqual(
             bold_narrator("Anas bin Mālik narrated ...", "explanation"),
             "Anas bin Mālik narrated ...",
         )
         self.assertEqual(bold_narrator("He said: something", "virtue"), "He said: something")
+        self.assertEqual(bold_narrator("He said: something", "explanation"), "He said: something")
+
+    def test_bolds_explanation_with_honorific_and_narration_verb(self):
+        out = bold_narrator(
+            'Anas (<hon kind="ra">رَضِيَ اللَّهُ عَنْهُ</hon>) narrated that ...',
+            "explanation",
+        )
+        self.assertEqual(
+            out,
+            '<b>Anas (<hon kind="ra">رَضِيَ اللَّهُ عَنْهُ</hon>)</b> narrated that ...',
+        )
+        out2 = bold_narrator(
+            'Buraydah al-Aslamī (<hon kind="ra">رَضِيَ اللَّهُ عَنْهُ</hon>) said that ...',
+            "explanation",
+        )
+        self.assertTrue(
+            out2.startswith('<b>Buraydah al-Aslamī (<hon kind="ra">رَضِيَ اللَّهُ عَنْهُ</hon>)</b> said')
+        )
+
+    def test_bolds_explanation_with_prophet_title(self):
+        out = bold_narrator("The Prophet ﷺ said, “...”", "explanation")
+        self.assertTrue(out.startswith("<b>The Prophet ﷺ</b> said"))
+
+    def test_leaves_explanation_commentary_and_clause_openers_untouched(self):
+        asked = 'In this du‘ā’ Mūsā (<hon kind="as">عَلَيْهِ السَّلَام</hon>) asked Allah ...'
+        explains = 'Ibn Kathir (<hon kind="rh">رَحِمَهُ اللَّهُ</hon>) explains that ...'
+        clause_id_114 = (
+            'By saying this duʿā’, you remind yourself of what Ibrāhīm '
+            '(<hon kind="as">عَلَيْهِ السَّلَام</hon>) said. You affirm ...'
+        )
+        self.assertEqual(bold_narrator(asked, "explanation"), asked)
+        self.assertEqual(bold_narrator(explains, "explanation"), explains)
+        self.assertEqual(bold_narrator(clause_id_114, "explanation"), clause_id_114)
 
 
 class QuoteTests(unittest.TestCase):

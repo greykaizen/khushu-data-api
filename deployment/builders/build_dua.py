@@ -23,7 +23,7 @@ Verify: 491 duas, per-post counts sum 491 & match source recount, dhikr-dua
 reconciles to 491, 186 articles (bodies present), 2 cats / 12 article-cats,
 audio mirror tally vs files, sample text byte-equal (post-unescape).
 """
-import sqlite3, os, json, glob, sys, html, hashlib, re
+import sqlite3, os, json, glob, sys, html, hashlib, re, unicodedata
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, ROOT)
@@ -32,6 +32,66 @@ SRC = os.path.join(ROOT, "archive", "assets", "dua_dhikr")
 OUT = os.path.join(ROOT, "data", "build")
 DUA_JSON = os.path.join(SRC, "dua_data.canonical.json")
 ORIGINAL_JSON = os.path.join(SRC, "dua_data.original.json")
+
+# Verified Companion / Prophetic scholar IDs in `scholars_info.db` (never guessed).
+VERIFIED_DUA_COMPANIONS: dict[str, int] = {
+    "the messenger of allah": 1,
+    "the prophet": 1,
+    "abu bakr al-siddiq": 2,
+    "umar b. al-khattab": 3,
+    "umar ibn al-khattab": 3,
+    "uthman b. affan": 4,
+    "uthman ibn affan": 4,
+    "ali": 5,
+    "ali b. abi talib": 5,
+    "sa'd b. abi waqqas": 9,
+    "sad b. abi waqqas": 9,
+    "abu hurayrah": 13,
+    "abu hurayra": 13,
+    "ibn abbas": 17,
+    "ibn umar": 18,
+    "anas": 19,
+    "anas b. malik": 19,
+    "anas bin malik": 19,
+    "abu dharr": 23,
+    "mu'adh b. jabal": 32,
+    "muadh b. jabal": 32,
+    "jabir": 34,
+    "jabir b. abdullah": 34,
+    "abu al-darda": 37,
+    "abu sa'id al-khudri": 38,
+    "abu said al-khudri": 38,
+    "ubayy b. ka'b": 39,
+    "ubayy b. kab": 39,
+    "abu musa al-ash'ari": 41,
+    "abu musa al-ashari": 41,
+    "aishah": 53,
+    "aisha": 53,
+    "umm salamah": 56,
+    "thawban": 130,
+    "al-bara' b. azib": 400,
+    "buraydah": 3131,
+    "buraydah al-aslami": 3131,
+    "abu malik al-ash'ari": 5372,
+    "abu malik al-ashari": 5372,
+    "ibn mas'ud": 16,
+    "ibn masud": 16,
+}
+
+_TAG_RE = re.compile(r"<[^>]+>")
+
+
+def _fold_narrator_key(raw_bold: str) -> str:
+    plain = _TAG_RE.sub("", raw_bold)
+    plain = re.sub(r"\([^)]*\)", "", plain)
+    plain = plain.replace("ﷺ", "")
+    # Fold diacritics and curly quotes to match ASCII lookup keys.
+    decomposed = unicodedata.normalize("NFKD", plain)
+    ascii_only = "".join(ch for ch in decomposed if not unicodedata.combining(ch))
+    ascii_only = ascii_only.replace("ʿ", "").replace("ʾ", "").replace("‘", "'").replace("’", "'")
+    ascii_only = re.sub(r"^\s*'+", "", ascii_only)
+    ascii_only = re.sub(r"\s+", " ", ascii_only).strip().lower()
+    return ascii_only
 
 def u(s): return html.unescape(s or "")
 def compact(v): return json.dumps(v, ensure_ascii=False, separators=(",", ":"))
@@ -51,6 +111,9 @@ def main():
       CREATE TABLE dua_posts(post_id INTEGER PRIMARY KEY, post_title TEXT,
         category TEXT, subcategory TEXT, dua_count INTEGER);
       CREATE TABLE dua_categories(category TEXT PRIMARY KEY, post_count INTEGER, dua_count INTEGER);
+      CREATE TABLE dua_narrator_links(dua_id INTEGER NOT NULL, field TEXT NOT NULL,
+        scholar_id INTEGER NOT NULL, match_text TEXT NOT NULL,
+        PRIMARY KEY(dua_id, field));
 
       CREATE TABLE article_categories(id INTEGER PRIMARY KEY, name TEXT, slug TEXT, count INTEGER);
       CREATE TABLE articles(id INTEGER PRIMARY KEY, title TEXT, slug TEXT, link TEXT,
@@ -78,6 +141,22 @@ def main():
              x["virtue"], x["explanation"], x.get("reference") or None, asset,
              compact(x["blocks"])),
         )
+        fields = x.get("blocks", {}).get("fields", {})
+        for field in ("virtue", "explanation"):
+            blocks = fields.get(field) or []
+            if not blocks:
+                continue
+            m = re.match(r"^\s*<b>(.*?)</b>", blocks[0].get("text") or "")
+            if not m:
+                continue
+            key = _fold_narrator_key(m.group(1))
+            scholar_id = VERIFIED_DUA_COMPANIONS.get(key)
+            if scholar_id is not None:
+                plain_match = re.sub(r"\s+", " ", _TAG_RE.sub("", m.group(1))).strip()
+                c.execute(
+                    "INSERT OR IGNORE INTO dua_narrator_links VALUES(?,?,?,?)",
+                    (x["id"], field, scholar_id, plain_match),
+                )
 
     posts = {}
     for x in duas:

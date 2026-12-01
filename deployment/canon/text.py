@@ -77,6 +77,13 @@ NARRATOR_VERBS = (
     r"narrated|narrates|reported|reports|said|says|replied|mentions?|"
     r"relates?|informed|explained|stated|added|continued"
 )
+EXPLANATION_NARRATION_VERBS = (
+    r"narrated|narrates|reported|reports|said|says|relates?|related|informed"
+)
+EXPLANATION_CLAUSE_OPENERS_RE = re.compile(
+    r"^(?:By|In|On|At|For|From|With|This|That|These|Those|Next|When|While|"
+    r"Here|Commenting|After|Before|You)\b"
+)
 SPEECH_VERBS_RE = re.compile(
     r"\b(?:said|says|narrated|reported|replied|asked|supplicated|wrote|"
     r"mentioned|added|continued|explained|stated|commanded|prohibited|"
@@ -371,23 +378,23 @@ def wrap_honorifics(text: str, field: str, issues: list | None = None) -> str:
 
 
 def bold_narrator(text: str, field: str, issues: list | None = None) -> str:
-    """Bold the narrator/subject at the start of a virtue narration.
+    """Bold the narrator/subject at the start of a virtue or explanation narration.
 
-    Only the first paragraph and only when the prefix looks like a narrator
-    (an honorific, a prophetic title, or a multi-word proper name). Never
-    guesses inside commentary or explanation.
+    Only the first paragraph. In `virtue`, accepts an honorific, a prophetic
+    title, or a multi-word proper name. In `explanation`, applies only when the
+    paragraph opens directly with an honorific-carrying name or prophetic title
+    followed by an explicit narration verb (never commentary or prose clauses).
     """
-    if field != "virtue":
+    if field not in {"virtue", "explanation"}:
         return text
 
     first, sep, rest = text.partition("\n\n")
-    if first.lstrip().startswith("<b>"):
-        return text
-    if first.lstrip().startswith("“") or first.lstrip().startswith("‘"):
+    if first.lstrip().startswith(("<b>", "“", "‘")):
         return text
 
+    verbs = NARRATOR_VERBS if field == "virtue" else EXPLANATION_NARRATION_VERBS
     m = re.match(
-        r"^(?P<subject>[A-Z].*?)\s*(?P<verb>" + NARRATOR_VERBS + r")\b",
+        r"^(?P<subject>[A-Z].*?)\s*(?P<verb>" + verbs + r")\b",
         first,
         re.DOTALL,
     )
@@ -399,14 +406,26 @@ def bold_narrator(text: str, field: str, issues: list | None = None) -> str:
     if not subject_plain or len(subject_plain) > 110:
         return text
 
+    if re.match(r"^(?:He|She|It|They|We|I)\b", subject_plain):
+        return text
+
     has_honorific = "<hon " in subject
     is_prophet = re.match(r"^(?:The Messenger of Allah|The Prophet)\b", subject_plain) is not None
-    is_multiword_name = (
-        re.match(r"^[A-Z][^\s]*(?:\s+[^\s]+)+", subject_plain) is not None
-        and re.match(r"^(?:He|She|It|They|We|I)\b", subject_plain) is None
-    )
-    if not (has_honorific or is_prophet or is_multiword_name):
-        return text
+
+    if field == "explanation":
+        if EXPLANATION_CLAUSE_OPENERS_RE.match(subject_plain):
+            return text
+        subject_body = subject[:-1].rstrip() if subject.endswith(",") else subject
+        if "," in subject_body:
+            return text
+        if not (has_honorific or is_prophet):
+            return text
+    else:
+        is_multiword_name = (
+            re.match(r"^[A-Z][^\s]*(?:\s+[^\s]+)+", subject_plain) is not None
+        )
+        if not (has_honorific or is_prophet or is_multiword_name):
+            return text
 
     # Keep a trailing comma outside the bold run: "Muʿādh …, narrated".
     suffix = ""

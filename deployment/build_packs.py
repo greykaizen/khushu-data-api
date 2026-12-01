@@ -211,8 +211,14 @@ def build_hadith_packs():
         out.append(_pack(pid,"hadith","khushu-hadith.db",tb,fb,"on_demand",path,ic,detail={"collection":coll}))
     # shared narrator-bio table (cross-collection) as its own lazy pack
     pid="hadith-scholars"; path,f=_new_frag(pid,MF)
-    _copy_tables_ddl(f,m,["scholars"]); _copy_rows(f,m,"scholars")
-    ic,tb,fb=_finish(path,f,["scholars"],[])
+    sch_tabs=[t for t in ("scholars","scholar_collection_counts") if t in list_non_fts_tables(m)]
+    _copy_tables_ddl(f,m,sch_tabs)
+    for t in sch_tabs: _copy_rows(f,m,t)
+    sch_fts=[]
+    if "scholars_fts" in list_fts(m):
+        f.execute("CREATE VIRTUAL TABLE \"scholars_fts\" USING fts5(short_name, full_name, arabic, kunya, city, content='scholars', content_rowid='id', tokenize='unicode61')")
+        f.execute("INSERT INTO \"scholars_fts\"(\"scholars_fts\") VALUES('rebuild')"); sch_fts.append("scholars_fts")
+    ic,tb,fb=_finish(path,f,sch_tabs,sch_fts)
     out.append(_pack(pid,"hadith","khushu-hadith.db",tb,fb,"on_demand",path,ic,detail={"component":"scholars"}))
     return out
 

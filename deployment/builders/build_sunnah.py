@@ -52,6 +52,7 @@ def build_collection(coll):
         "CREATE INDEX IF NOT EXISTS ix_hadiths_num ON hadiths(collection_id, CAST(number AS INTEGER))",
         "CREATE INDEX IF NOT EXISTS ix_contents_hid ON hadith_contents(hadith_id)",
         "CREATE INDEX IF NOT EXISTS ix_narr_hid ON hadith_narrators(hadith_id)",
+        "CREATE INDEX IF NOT EXISTS ix_narr_lookup ON hadith_narrators(source, narrator_id, hadith_id)",
         "CREATE INDEX IF NOT EXISTS ix_grade_hid ON hadith_grades(hadith_id)",
     ]:
         dst.execute(sql)
@@ -100,10 +101,64 @@ def build_scholars():
     cols = [d[0] for d in src.execute("SELECT * FROM scholars LIMIT 0").description]
     dst.executemany(f"INSERT INTO scholars VALUES ({','.join('?'*len(cols))})", rows)
     dst.execute("CREATE INDEX IF NOT EXISTS ix_scholars_rank ON scholars(rank)")
+
+    # External-content FTS5 for instant diacritic-tolerant narrator search.
+    dst.execute(
+        "CREATE VIRTUAL TABLE scholars_fts USING fts5("
+        "short_name, full_name, arabic, kunya, city, "
+        "content='scholars', content_rowid='id', tokenize='unicode61')"
+    )
+    dst.execute("INSERT INTO scholars_fts(scholars_fts) VALUES('rebuild')")
+
+    # Precomputed per-collection hadith counts across the 6 narrated collections
+    # so Scholar sheets show accurate counts even before a collection is installed.
+    dst.execute(
+        "CREATE TABLE scholar_collection_counts("
+        "scholar_id INTEGER NOT NULL, collection_id TEXT NOT NULL, "
+        "total_count INTEGER NOT NULL, primary_count INTEGER NOT NULL, "
+        "PRIMARY KEY(scholar_id, collection_id))"
+    )
+    narrated_map = [
+        ("bukhari", "bukhari"),
+        ("muslim", "muslim"),
+        ("abudawud", "abu_dawud"),
+        ("tirmidhi", "tirmidhi"),
+        ("nasai", "nasai"),
+        ("ibnmajah", "ibn_majah"),
+    ]
+    count_rows = []
+    for src_coll, pack_coll in narrated_map:
+        db_path = f"{OUT}/sunnah_{src_coll}.db"
+        if not os.path.exists(db_path):
+            continue
+        cc = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+        for nid, tot, prim in cc.execute("""
+            SELECT hn.narrator_id,
+                   COUNT(DISTINCT hn.hadith_id),
+                   COUNT(DISTINCT CASE WHEN hn.position = m.max_pos THEN hn.hadith_id END)
+            FROM hadith_narrators hn
+            JOIN (
+                SELECT hadith_id, MAX(position) AS max_pos
+                FROM hadith_narrators
+                WHERE source='scholars'
+                GROUP BY hadith_id
+            ) m ON m.hadith_id = hn.hadith_id
+            WHERE hn.source='scholars'
+            GROUP BY hn.narrator_id
+        """):
+            count_rows.append((nid, pack_coll, tot, prim))
+        cc.close()
+    if count_rows:
+        dst.executemany("INSERT INTO scholar_collection_counts VALUES (?,?,?,?)", count_rows)
+    dst.execute(
+        "CREATE INDEX IF NOT EXISTS ix_scholar_counts_coll "
+        "ON scholar_collection_counts(collection_id, total_count DESC)"
+    )
+
     dst.commit()
     s=src.execute("select count(*) from scholars").fetchone()[0]
     d=dst.execute("select count(*) from scholars").fetchone()[0]
-    print(f"  scholars      rows={d} (src {s}) text={'OK' if s==d else 'DIFF'}")
+    print(f"  scholars      rows={d} (src {s}) counts={len(count_rows)} text={'OK' if s==d else 'DIFF'}")
     src.close(); dst.close(); return s==d
 
 def main():
