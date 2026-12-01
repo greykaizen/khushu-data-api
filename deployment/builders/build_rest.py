@@ -19,17 +19,11 @@ def fresh(name, ddl):
 
 # ---- events.db ----
 def build_events():
-    c,db=fresh("events.db","""CREATE TABLE event_packs(id TEXT PRIMARY KEY, title TEXT, source TEXT);
-      CREATE TABLE events(id TEXT PRIMARY KEY, title TEXT, hijri_month INTEGER, hijri_day INTEGER,
-        category TEXT, recurrence TEXT, source TEXT, confidence TEXT);""")
-    d=json.load(open(f"{API}/assets/islamic_calendar/islamic_events.json"))
-    for e in d.get("pack",{}).items() if isinstance(d.get("pack"),dict) else []: pass
-    pk=d.get("pack"); c.execute("INSERT INTO event_packs VALUES(?,?,?)",(str(pk.get("id","khushu-core-islamic-events")),str(pk.get("title","")),str(pk.get("source",""))) if isinstance(pk,dict) else None) if isinstance(pk,dict) else None
-    for e in d["events"]:
-        c.execute("INSERT INTO events VALUES(?,?,?,?,?,?,?,?)",(e["id"],e["title"],e.get("hijriMonth"),e.get("hijriDay"),e.get("category"),e.get("recurrence"),e.get("source"),e.get("confidence")))
-    n=c.execute("select count(*) from events").fetchone()[0]
-    assert n==11, f"events {n}"
-    c.execute("PRAGMA user_version=1");c.commit();c.close(); print(f"  events.db: {n} events")
+    try:
+        from builders.build_calendar import build_events as _build_calendar_events
+    except ImportError:
+        from build_calendar import build_events as _build_calendar_events
+    _build_calendar_events()
 
 # ---- adhan.db (asset_id refs) ----
 def build_adhan():

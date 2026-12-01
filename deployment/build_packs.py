@@ -30,7 +30,7 @@ DB   = os.path.join(ROOT, "data", "db")
 PACKS= os.path.join(ROOT, "data", "packs")
 MANIFEST = os.path.join(ROOT, "data", "manifest", "packs.json")
 VERSION = "v2026.11"
-CONTENT_VERSION = "v2026.12"
+CONTENT_VERSION = "v2026.13"
 USER_VERSION = 202611
 TAG = re.compile(r"<[^>]+>")
 

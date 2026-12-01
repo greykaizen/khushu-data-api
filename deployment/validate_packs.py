@@ -41,6 +41,23 @@ for p in m["packs"]:
                         fails.append(f"content id={rid} plain markup: {value[:60]!r}")
             nf=c.execute("SELECT COUNT(*) FROM dua_fts").fetchone()[0]
             if nf!=491: fails.append(f"content dua_fts rows {nf} != 491")
+            cal_packs=c.execute("SELECT COUNT(*) FROM calendar_packs").fetchone()[0]
+            if cal_packs<3: fails.append(f"content calendar_packs {cal_packs} < 3")
+            cal_core=c.execute("SELECT COUNT(*) FROM calendar_events WHERE pack_id='khushu-core-islamic-events'").fetchone()[0]
+            if cal_core!=19: fails.append(f"content core calendar_events {cal_core} != 19")
+            cal_ev=c.execute("SELECT COUNT(*) FROM calendar_events").fetchone()[0]
+            if cal_ev<50: fails.append(f"content total calendar_events {cal_ev} < 50")
+            cal_loc=c.execute("SELECT COUNT(*) FROM calendar_event_localizations").fetchone()[0]
+            if cal_loc<200: fails.append(f"content calendar_event_localizations {cal_loc} < 200")
+            cal_mon=c.execute("SELECT COUNT(DISTINCT locale) FROM calendar_month_names").fetchone()[0]
+            if cal_mon<23: fails.append(f"content calendar_month_names locales {cal_mon} < 23")
+            cal_cnt=c.execute("SELECT COUNT(DISTINCT country_code) FROM calendar_country_tables").fetchone()[0]
+            if cal_cnt!=42: fails.append(f"content calendar_country_tables countries {cal_cnt} != 42")
+            cal_sight=c.execute("SELECT COUNT(*) FROM calendar_sightings").fetchone()[0]
+            if cal_sight<400: fails.append(f"content calendar_sightings {cal_sight} < 400")
+            tr_miraj=c.execute("SELECT wiki_url FROM calendar_event_localizations WHERE event_id='isra_miraj' AND locale='tr'").fetchone()
+            if not tr_miraj or "Mira%C3%A7_Kandili" not in (tr_miraj[0] or ""):
+                fails.append(f"content tr isra_miraj wiki_url invalid: {tr_miraj}")
     c.close()
 print(f"integrity+tables: {len(m['packs'])} packs, {len(fails)} issues")
 if ARGS.only == "content":

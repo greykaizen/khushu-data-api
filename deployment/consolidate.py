@@ -27,6 +27,9 @@ ASSETS_MAP={"assets":"assets"}
 CONTENT_MAP={"duas":"dua_items","dua_posts":"dua_posts","dua_categories":"dua_categories",
   "articles":"article_items","article_categories":"article_categories","article_members":"article_members",
   "names":"names_names","asma_packs":"names_packs","events":"calendar_events","event_packs":"calendar_packs",
+  "event_localizations":"calendar_event_localizations","month_names":"calendar_month_names",
+  "weekday_names":"calendar_weekday_names","country_hijri_tables":"calendar_country_tables",
+  "sightings":"calendar_sightings",
   "curated_sets":"curated_sets","curated_refs":"curated_refs","science_topics":"curated_science_topics",
   "science_pages":"curated_science_pages","science_images":"curated_science_images",
   "science_topic_ayahs":"curated_science_topic_ayahs"}
@@ -120,7 +123,15 @@ def build(only: str | None = None):
     if only in (None, "content"):
         c=new_target("khushu-content"); attach(c,"dua.db",CONTENT_MAP,"content")
         for srcf,nm,tag in [("names.db",{"names":"names_names","asma_packs":"names_packs"},"names"),
-                            ("events.db",{"events":"calendar_events","event_packs":"calendar_packs"},"cal"),
+                            ("events.db",{
+                                "events":"calendar_events",
+                                "event_packs":"calendar_packs",
+                                "event_localizations":"calendar_event_localizations",
+                                "month_names":"calendar_month_names",
+                                "weekday_names":"calendar_weekday_names",
+                                "country_hijri_tables":"calendar_country_tables",
+                                "sightings":"calendar_sightings",
+                            },"cal"),
                             ("curated.db",{"curated_sets":"curated_sets","curated_titles":"curated_titles","recommended_rules":"recommended_rules","recommended_defaults":"recommended_defaults","recommended_texts":"recommended_texts","science_topics":"curated_science_topics","science_pages":"curated_science_pages","science_images":"curated_science_images"},"cur")]:
             attach(c,srcf,nm,tag)
         attach(c,"assets.db",ASSETS_MAP,"assets")   # embedded registry for offline resolution

@@ -1,11 +1,11 @@
 {
- "version": "v2026.12",
- "user_version": 202612,
+ "version": "v2026.13",
+ "user_version": 202613,
  "pack_url_template": "https://github.com/greykaizen/khushu-data-api/releases/download/packs-{family}-{version}/{file}",
  "total_packs": 104,
- "total_bytes": 874512384,
+ "total_bytes": 874713088,
  "tier_bytes": {
-  "prebundle": 51236864,
+  "prebundle": 51437568,
   "first_run": 8343552,
   "on_demand": 814931968
  },
@@ -52,6 +52,11 @@
     "names_names",
     "calendar_packs",
     "calendar_events",
+    "calendar_event_localizations",
+    "calendar_month_names",
+    "calendar_weekday_names",
+    "calendar_country_tables",
+    "calendar_sightings",
     "curated_sets",
     "curated_titles",
     "recommended_rules",
@@ -79,9 +84,9 @@
     "reading_fts"
    ],
    "file": "content.db",
-   "bytes": 8167424,
-   "sha256": "9d9ef6da6181175361dfbae63c70ff74e85a9520803c92e0491aaa4c93188214",
-   "version": "v2026.12"
+   "bytes": 8368128,
+   "sha256": "aa4f9d7fd47da1ec2d21ead942eedf0db114130468ac10750c13006e84a68e4c",
+   "version": "v2026.13"
   },
   {
    "id": "hadith-abu_dawud",
