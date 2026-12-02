@@ -3,9 +3,9 @@
  "user_version": 202614,
  "pack_url_template": "https://github.com/greykaizen/khushu-data-api/releases/download/packs-{family}-{version}/{file}",
  "total_packs": 104,
- "total_bytes": 885923840,
+ "total_bytes": 885940224,
  "tier_bytes": {
-  "prebundle": 51474432,
+  "prebundle": 51490816,
   "first_run": 8343552,
   "on_demand": 826105856
  },
@@ -85,8 +85,8 @@
     "reading_fts"
    ],
    "file": "content.db",
-   "bytes": 8404992,
-   "sha256": "bf2c8fbe4707b913bcbbc8c781bd7054dca0c48f4d2ebf74e197af5245dd9631",
+   "bytes": 8421376,
+   "sha256": "f7bc2b77cf01eb8e08ec2221cfcd61587767f79cf320a4230e99f9992778ea22",
    "version": "v2026.14"
   },
   {

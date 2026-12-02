@@ -72,6 +72,15 @@ _HADITH_CITE_RE = re.compile(
     re.IGNORECASE,
 )
 
+# Bare citation inside the `reference` field (`Abū Dāwūd 2130`, `Bukhārī: 52`).
+# Excludes volume/page forms like `1/220` via negative lookahead `(?![:/\d])`.
+_BARE_HADITH_CITE_RE = re.compile(
+    r"\b(?P<coll>"
+    + "|".join(sorted((re.escape(k) for k in _HADITH_COLLECTIONS), key=len, reverse=True))
+    + r")(?P<sep>\s*:\s*|\s+)(?P<num>\d{1,5}[a-z]?)(?![:/\d])",
+    re.IGNORECASE,
+)
+
 # One citation inside a parenthesised comma/semicolon list, without the parens.
 _HADITH_PART_RE = re.compile(
     r"^\s*(?P<coll>"
@@ -168,8 +177,20 @@ def type_references(text: str, field: str, issues: list | None = None) -> str:
             return f'(<ref id="{slug}">{raw}</ref>)'
         return f"(<ref>{raw}</ref>)"
 
-    # Skip anything already inside a tag so the transform is idempotent.
-    parts = re.split(r"(<[^>]+>)", text)
+    def bare_hadith_sub(m: re.Match) -> str:
+        coll = m.group("coll").lower()
+        slug = _HADITH_COLLECTIONS.get(coll)
+        raw = f"{m.group('coll')}{m.group('sep')}{m.group('num')}"
+        if slug:
+            return f'<ref id="{slug}">{raw}</ref>'
+        return m.group(0)
+
+    # Skip complete ref/qref elements and other inline tags so the transform is idempotent.
+    parts = re.split(
+        r"(<(?:qref|ref)\b[^>]*>.*?</(?:qref|ref)>|<[^>]+>)",
+        text,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
     out: list[str] = []
     for part in parts:
         if part.startswith("<") and part.endswith(">"):
@@ -178,6 +199,8 @@ def type_references(text: str, field: str, issues: list | None = None) -> str:
         part = _CITATION_GROUP_RE.sub(_type_citation_group, part)
         part = _QURAN_CITE_RE.sub(quran_sub, part)
         part = _HADITH_CITE_RE.sub(hadith_sub, part)
+        if field == "reference":
+            part = _BARE_HADITH_CITE_RE.sub(bare_hadith_sub, part)
         out.append(part)
     return "".join(out)
 

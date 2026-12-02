@@ -101,6 +101,17 @@ class HadithCitationTest(unittest.TestCase):
         text = "(Aḥmad 2155)"
         self.assertEqual(type_references(text, "virtue"), text)
 
+    def test_bare_reference_field_gets_typed_and_is_idempotent(self):
+        src = "• Bukhārī 3371;\n• Abū Dāwūd: 4727;\n• Nasā’ī in Sunan al-Kubrā 8809;\n• Abū Dāwūd"
+        out = type_references(src, "reference")
+        self.assertIn('<ref id="bukhari">Bukhārī 3371</ref>;', out)
+        self.assertIn('<ref id="abu_dawud">Abū Dāwūd: 4727</ref>;', out)
+        # Unnumbered or alternate sub-collection must stay plain text
+        self.assertIn("Nasā’ī in Sunan al-Kubrā 8809", out)
+        self.assertTrue(out.endswith("• Abū Dāwūd"))
+        # Idempotent
+        self.assertEqual(type_references(out, "reference"), out)
+
 
 class ParseQuranRefTest(unittest.TestCase):
     def test_single_ayah(self):

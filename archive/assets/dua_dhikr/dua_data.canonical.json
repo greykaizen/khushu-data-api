@@ -50,7 +50,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 2130"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 2130</ref>"
           }
         ]
       }
@@ -107,7 +107,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Ibn Mājah 1907"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 1907</ref>"
           }
         ]
       }
@@ -229,7 +229,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 2160"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 2160</ref>"
           }
         ]
       }
@@ -286,7 +286,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 141"
+            "text": "<ref id=\"bukhari\">Bukhārī 141</ref>"
           }
         ]
       }
@@ -655,11 +655,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 3371;"
+            "text": "<ref id=\"bukhari\">Bukhārī 3371</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 3280"
+            "text": "<ref id=\"bukhari\">Bukhārī 3280</ref>"
           }
         ]
       }
@@ -724,7 +724,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3429"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3429</ref>"
           }
         ]
       }
@@ -781,7 +781,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3563"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3563</ref>"
           }
         ]
       }
@@ -838,7 +838,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2713"
+            "text": "<ref id=\"muslim\">Muslim 2713</ref>"
           }
         ]
       }
@@ -1025,7 +1025,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1555"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1555</ref>"
           }
         ]
       }
@@ -1090,7 +1090,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Ibn Mājah 2424"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 2424</ref>"
           }
         ]
       }
@@ -1147,7 +1147,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Ibn Mājah 925"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 925</ref>"
           }
         ]
       }
@@ -1204,7 +1204,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1617"
+            "text": "<ref id=\"nasai\">Nasā’ī 1617</ref>"
           }
         ]
       }
@@ -1382,7 +1382,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 1549;"
+            "text": "<ref id=\"bukhari\">Bukhārī 1549</ref>;"
           },
           {
             "type": "bullet",
@@ -1443,7 +1443,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 1632"
+            "text": "<ref id=\"bukhari\">Bukhārī 1632</ref>"
           }
         ]
       }
@@ -1500,7 +1500,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1892"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1892</ref>"
           }
         ]
       }
@@ -1695,7 +1695,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 1218"
+            "text": "<ref id=\"muslim\">Muslim 1218</ref>"
           }
         ]
       }
@@ -1812,7 +1812,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3585"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3585</ref>"
           }
         ]
       }
@@ -2542,7 +2542,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Tirmidhī 3575;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3575</ref>;"
           },
           {
             "type": "bullet",
@@ -2745,11 +2745,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 6306;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6306</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 7373;"
+            "text": "<ref id=\"bukhari\">Bukhārī 7373</ref>;"
           },
           {
             "type": "bullet",
@@ -2880,7 +2880,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1555"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1555</ref>"
           }
         ]
       }
@@ -3018,7 +3018,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3557"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3557</ref>"
           }
         ]
       }
@@ -3141,7 +3141,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Composite: Tirmidhī 3392, 3529"
+            "text": "Composite: <ref id=\"tirmidhi\">Tirmidhī 3392</ref>, 3529"
           }
         ]
       }
@@ -3264,7 +3264,7 @@
           },
           {
             "type": "bullet",
-            "text": "Tirmidhi 3544"
+            "text": "<ref id=\"tirmidhi\">Tirmidhi 3544</ref>"
           }
         ]
       }
@@ -3387,7 +3387,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5073"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5073</ref>"
           }
         ]
       }
@@ -3732,7 +3732,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2723"
+            "text": "<ref id=\"muslim\">Muslim 2723</ref>"
           }
         ]
       }
@@ -3871,7 +3871,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5084"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5084</ref>"
           }
         ]
       }
@@ -3994,15 +3994,15 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5069;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5069</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5078;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5078</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd: 4727"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd: 4727</ref>"
           }
         ]
       }
@@ -4228,11 +4228,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5090, Aḥmad 20430;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5090</ref>, Aḥmad 20430;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī: 52"
+            "text": "<ref id=\"bukhari\">Bukhārī: 52</ref>"
           }
         ]
       }
@@ -4359,15 +4359,15 @@
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 2344;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 2344</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6472;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6472</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 4563"
+            "text": "<ref id=\"bukhari\">Bukhārī 4563</ref>"
           }
         ]
       }
@@ -4514,7 +4514,7 @@
           },
           {
             "type": "bullet",
-            "text": "Muslim 1884;"
+            "text": "<ref id=\"muslim\">Muslim 1884</ref>;"
           },
           {
             "type": "bullet",
@@ -4653,11 +4653,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Tirmidhī 3388;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3388</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5088"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5088</ref>"
           }
         ]
       }
@@ -4733,15 +4733,15 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 2692;"
+            "text": "<ref id=\"muslim\">Muslim 2692</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6405;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6405</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 3464"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3464</ref>"
           }
         ]
       }
@@ -4813,7 +4813,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 3293;"
+            "text": "<ref id=\"bukhari\">Bukhārī 3293</ref>;"
           },
           {
             "type": "bullet",
@@ -5031,7 +5031,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2140, Abū Dāwūd 1503"
+            "text": "<ref id=\"muslim\">Muslim 2140</ref>, <ref id=\"abu_dawud\">Abū Dāwūd 1503</ref>"
           }
         ]
       }
@@ -5684,7 +5684,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Tirmidhī 3575;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3575</ref>;"
           },
           {
             "type": "bullet",
@@ -5855,11 +5855,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 6306;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6306</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 7373;"
+            "text": "<ref id=\"bukhari\">Bukhārī 7373</ref>;"
           },
           {
             "type": "bullet",
@@ -5990,7 +5990,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1555"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1555</ref>"
           }
         ]
       }
@@ -6133,11 +6133,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5074;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5074</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 3557"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3557</ref>"
           }
         ]
       }
@@ -6260,7 +6260,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Composite: Tirmidhī 3392, 3529"
+            "text": "Composite: <ref id=\"tirmidhi\">Tirmidhī 3392</ref>, 3529"
           }
         ]
       }
@@ -6382,7 +6382,7 @@
           },
           {
             "type": "bullet",
-            "text": "Tirmidhi 3544"
+            "text": "<ref id=\"tirmidhi\">Tirmidhi 3544</ref>"
           }
         ]
       }
@@ -6501,7 +6501,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5073"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5073</ref>"
           }
         ]
       }
@@ -6846,7 +6846,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2723"
+            "text": "<ref id=\"muslim\">Muslim 2723</ref>"
           }
         ]
       }
@@ -6981,7 +6981,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5084"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5084</ref>"
           }
         ]
       }
@@ -7104,15 +7104,15 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5069;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5069</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5078;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5078</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd: 4727"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd: 4727</ref>"
           }
         ]
       }
@@ -7330,11 +7330,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5090, Aḥmad 20430;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5090</ref>, Aḥmad 20430;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī: 52"
+            "text": "<ref id=\"bukhari\">Bukhārī: 52</ref>"
           }
         ]
       }
@@ -7461,15 +7461,15 @@
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 2344;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 2344</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6472;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6472</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 4563"
+            "text": "<ref id=\"bukhari\">Bukhārī 4563</ref>"
           }
         ]
       }
@@ -7607,7 +7607,7 @@
           },
           {
             "type": "bullet",
-            "text": "Muslim 1884;"
+            "text": "<ref id=\"muslim\">Muslim 1884</ref>;"
           },
           {
             "type": "bullet",
@@ -7742,11 +7742,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Tirmidhī 3388;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3388</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5088"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5088</ref>"
           }
         ]
       }
@@ -7823,11 +7823,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 2692;"
+            "text": "<ref id=\"muslim\">Muslim 2692</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6405"
+            "text": "<ref id=\"bukhari\">Bukhārī 6405</ref>"
           }
         ]
       }
@@ -7904,7 +7904,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 3293;"
+            "text": "<ref id=\"bukhari\">Bukhārī 3293</ref>;"
           },
           {
             "type": "bullet",
@@ -8126,7 +8126,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3604"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3604</ref>"
           }
         ]
       }
@@ -8189,11 +8189,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Tirmidhī 3404;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3404</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 2891;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 2891</ref>;"
           },
           {
             "type": "bullet",
@@ -8392,7 +8392,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 2311;"
+            "text": "<ref id=\"bukhari\">Bukhārī 2311</ref>;"
           },
           {
             "type": "bullet",
@@ -8477,7 +8477,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 4008, 807"
+            "text": "<ref id=\"bukhari\">Bukhārī 4008</ref>, 807"
           }
         ]
       }
@@ -8538,7 +8538,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3403"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3403</ref>"
           }
         ]
       }
@@ -8920,7 +8920,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 5017;"
+            "text": "<ref id=\"bukhari\">Bukhārī 5017</ref>;"
           },
           {
             "type": "bullet",
@@ -9005,7 +9005,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 3705"
+            "text": "<ref id=\"bukhari\">Bukhārī 3705</ref>"
           }
         ]
       }
@@ -9070,7 +9070,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6320"
+            "text": "<ref id=\"bukhari\">Bukhārī 6320</ref>"
           }
         ]
       }
@@ -9127,7 +9127,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5045"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5045</ref>"
           }
         ]
       }
@@ -9184,7 +9184,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2715"
+            "text": "<ref id=\"muslim\">Muslim 2715</ref>"
           }
         ]
       }
@@ -9249,7 +9249,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3392, 3529, Musnad Aḥmad 82"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3392</ref>, 3529, Musnad Aḥmad 82"
           }
         ]
       }
@@ -9306,7 +9306,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2713"
+            "text": "<ref id=\"muslim\">Muslim 2713</ref>"
           }
         ]
       }
@@ -9363,7 +9363,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5052"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5052</ref>"
           }
         ]
       }
@@ -9477,7 +9477,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5054"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5054</ref>"
           }
         ]
       }
@@ -9591,7 +9591,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6325"
+            "text": "<ref id=\"bukhari\">Bukhārī 6325</ref>"
           }
         ]
       }
@@ -9725,11 +9725,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 6313;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6313</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 247"
+            "text": "<ref id=\"bukhari\">Bukhārī 247</ref>"
           }
         ]
       }
@@ -9862,7 +9862,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 183"
+            "text": "<ref id=\"bukhari\">Bukhārī 183</ref>"
           }
         ]
       }
@@ -9984,7 +9984,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 770"
+            "text": "<ref id=\"muslim\">Muslim 770</ref>"
           }
         ]
       }
@@ -10041,7 +10041,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6317, 7499"
+            "text": "<ref id=\"bukhari\">Bukhārī 6317</ref>, 7499"
           }
         ]
       }
@@ -10106,7 +10106,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1618"
+            "text": "<ref id=\"nasai\">Nasā’ī 1618</ref>"
           }
         ]
       }
@@ -10163,7 +10163,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1617"
+            "text": "<ref id=\"nasai\">Nasā’ī 1617</ref>"
           }
         ]
       }
@@ -10272,7 +10272,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 775"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 775</ref>"
           }
         ]
       }
@@ -10357,7 +10357,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1132, Abū Dāwūd 873"
+            "text": "<ref id=\"nasai\">Nasā’ī 1132</ref>, <ref id=\"abu_dawud\">Abū Dāwūd 873</ref>"
           }
         ]
       }
@@ -10422,7 +10422,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 485"
+            "text": "<ref id=\"muslim\">Muslim 485</ref>"
           }
         ]
       }
@@ -10487,7 +10487,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 485"
+            "text": "<ref id=\"muslim\">Muslim 485</ref>"
           }
         ]
       }
@@ -10552,7 +10552,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1100"
+            "text": "<ref id=\"nasai\">Nasā’ī 1100</ref>"
           }
         ]
       }
@@ -10609,7 +10609,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1699"
+            "text": "<ref id=\"nasai\">Nasā’ī 1699</ref>"
           }
         ]
       }
@@ -10710,7 +10710,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 775"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 775</ref>"
           }
         ]
       }
@@ -10767,7 +10767,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 744, Muslim 598"
+            "text": "<ref id=\"bukhari\">Bukhārī 744</ref>, <ref id=\"muslim\">Muslim 598</ref>"
           }
         ]
       }
@@ -10824,7 +10824,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 600"
+            "text": "<ref id=\"muslim\">Muslim 600</ref>"
           }
         ]
       }
@@ -10881,7 +10881,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 601"
+            "text": "<ref id=\"muslim\">Muslim 601</ref>"
           }
         ]
       }
@@ -10938,7 +10938,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 770"
+            "text": "<ref id=\"muslim\">Muslim 770</ref>"
           }
         ]
       }
@@ -11043,7 +11043,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 771"
+            "text": "<ref id=\"muslim\">Muslim 771</ref>"
           }
         ]
       }
@@ -11100,7 +11100,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6317, 7499"
+            "text": "<ref id=\"bukhari\">Bukhārī 6317</ref>, 7499"
           }
         ]
       }
@@ -11165,7 +11165,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1618"
+            "text": "<ref id=\"nasai\">Nasā’ī 1618</ref>"
           }
         ]
       }
@@ -11222,7 +11222,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1617"
+            "text": "<ref id=\"nasai\">Nasā’ī 1617</ref>"
           }
         ]
       }
@@ -11639,7 +11639,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 772"
+            "text": "<ref id=\"muslim\">Muslim 772</ref>"
           }
         ]
       }
@@ -11724,7 +11724,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1132, Abū Dāwūd 873"
+            "text": "<ref id=\"nasai\">Nasā’ī 1132</ref>, <ref id=\"abu_dawud\">Abū Dāwūd 873</ref>"
           }
         ]
       }
@@ -11789,7 +11789,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 771"
+            "text": "<ref id=\"muslim\">Muslim 771</ref>"
           }
         ]
       }
@@ -11846,7 +11846,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 487"
+            "text": "<ref id=\"muslim\">Muslim 487</ref>"
           }
         ]
       }
@@ -11923,7 +11923,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 794, Muslim 784;"
+            "text": "<ref id=\"bukhari\">Bukhārī 794</ref>, <ref id=\"muslim\">Muslim 784</ref>;"
           },
           {
             "type": "bullet",
@@ -11992,7 +11992,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 485"
+            "text": "<ref id=\"muslim\">Muslim 485</ref>"
           }
         ]
       }
@@ -12057,7 +12057,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 796"
+            "text": "<ref id=\"bukhari\">Bukhārī 796</ref>"
           }
         ]
       }
@@ -12126,7 +12126,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 799"
+            "text": "<ref id=\"bukhari\">Bukhārī 799</ref>"
           }
         ]
       }
@@ -12247,7 +12247,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 477;"
+            "text": "<ref id=\"muslim\">Muslim 477</ref>;"
           },
           {
             "type": "bullet",
@@ -12308,7 +12308,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 478"
+            "text": "<ref id=\"muslim\">Muslim 478</ref>"
           }
         ]
       }
@@ -12365,7 +12365,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 476"
+            "text": "<ref id=\"muslim\">Muslim 476</ref>"
           }
         ]
       }
@@ -12430,7 +12430,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 772"
+            "text": "<ref id=\"muslim\">Muslim 772</ref>"
           }
         ]
       }
@@ -12487,7 +12487,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 487"
+            "text": "<ref id=\"muslim\">Muslim 487</ref>"
           }
         ]
       }
@@ -12544,7 +12544,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 484"
+            "text": "<ref id=\"muslim\">Muslim 484</ref>"
           }
         ]
       }
@@ -12609,7 +12609,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 485"
+            "text": "<ref id=\"muslim\">Muslim 485</ref>"
           }
         ]
       }
@@ -12726,7 +12726,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 771"
+            "text": "<ref id=\"muslim\">Muslim 771</ref>"
           }
         ]
       }
@@ -12791,7 +12791,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1132, Abū Dāwūd 873"
+            "text": "<ref id=\"nasai\">Nasā’ī 1132</ref>, <ref id=\"abu_dawud\">Abū Dāwūd 873</ref>"
           }
         ]
       }
@@ -12848,11 +12848,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 483, Abū Dāwūd 873;"
+            "text": "<ref id=\"muslim\">Muslim 483</ref>, <ref id=\"abu_dawud\">Abū Dāwūd 873</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 483"
+            "text": "<ref id=\"muslim\">Muslim 483</ref>"
           }
         ]
       }
@@ -12917,7 +12917,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1100"
+            "text": "<ref id=\"nasai\">Nasā’ī 1100</ref>"
           }
         ]
       }
@@ -13031,7 +13031,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 579"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 579</ref>"
           }
         ]
       }
@@ -13148,7 +13148,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 850"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 850</ref>"
           }
         ]
       }
@@ -13298,7 +13298,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 6265;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6265</ref>;"
           },
           {
             "type": "bullet",
@@ -13461,7 +13461,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 3370;"
+            "text": "<ref id=\"bukhari\">Bukhārī 3370</ref>;"
           },
           {
             "type": "bullet",
@@ -13546,7 +13546,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 834"
+            "text": "<ref id=\"bukhari\">Bukhārī 834</ref>"
           }
         ]
       }
@@ -13611,7 +13611,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 588"
+            "text": "<ref id=\"muslim\">Muslim 588</ref>"
           }
         ]
       }
@@ -13668,7 +13668,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 832"
+            "text": "<ref id=\"bukhari\">Bukhārī 832</ref>"
           }
         ]
       }
@@ -13768,7 +13768,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 771"
+            "text": "<ref id=\"muslim\">Muslim 771</ref>"
           }
         ]
       }
@@ -13825,7 +13825,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1522"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1522</ref>"
           }
         ]
       }
@@ -13934,7 +13934,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 792"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 792</ref>"
           }
         ]
       }
@@ -13999,7 +13999,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1305"
+            "text": "<ref id=\"nasai\">Nasā’ī 1305</ref>"
           }
         ]
       }
@@ -14072,7 +14072,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 1495;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1495</ref>;"
           },
           {
             "type": "bullet",
@@ -14149,7 +14149,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Tirmidhī 3475;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3475</ref>;"
           },
           {
             "type": "bullet",
@@ -14226,7 +14226,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 996"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 996</ref>"
           }
         ]
       }
@@ -14283,7 +14283,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1425"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1425</ref>"
           }
         ]
       }
@@ -14404,11 +14404,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 1427, Tirmidhī 3566, Ibn Mājah 1179;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1427</ref>, <ref id=\"tirmidhi\">Tirmidhī 3566</ref>, <ref id=\"ibn_majah\">Ibn Mājah 1179</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 486"
+            "text": "<ref id=\"muslim\">Muslim 486</ref>"
           }
         ]
       }
@@ -14465,7 +14465,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 591"
+            "text": "<ref id=\"muslim\">Muslim 591</ref>"
           }
         ]
       }
@@ -14522,7 +14522,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 844"
+            "text": "<ref id=\"bukhari\">Bukhārī 844</ref>"
           }
         ]
       }
@@ -14579,7 +14579,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 594"
+            "text": "<ref id=\"muslim\">Muslim 594</ref>"
           }
         ]
       }
@@ -14636,7 +14636,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1522"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1522</ref>"
           }
         ]
       }
@@ -14774,15 +14774,15 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 597;"
+            "text": "<ref id=\"muslim\">Muslim 597</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 1504;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1504</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 596"
+            "text": "<ref id=\"muslim\">Muslim 596</ref>"
           }
         ]
       }
@@ -15094,7 +15094,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1523"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1523</ref>"
           }
         ]
       }
@@ -15224,7 +15224,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5079"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5079</ref>"
           }
         ]
       }
@@ -15281,7 +15281,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Ibn Mājah 925"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 925</ref>"
           }
         ]
       }
@@ -15338,7 +15338,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1699"
+            "text": "<ref id=\"nasai\">Nasā’ī 1699</ref>"
           }
         ]
       }
@@ -16263,15 +16263,15 @@
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 2344;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 2344</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6472;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6472</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 4563"
+            "text": "<ref id=\"bukhari\">Bukhārī 4563</ref>"
           }
         ]
       }
@@ -16407,11 +16407,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 2708;"
+            "text": "<ref id=\"muslim\">Muslim 2708</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 3604"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3604</ref>"
           }
         ]
       }
@@ -16589,7 +16589,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3528, Aḥmad 6696"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3528</ref>, Aḥmad 6696"
           }
         ]
       }
@@ -16646,7 +16646,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1554"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1554</ref>"
           }
         ]
       }
@@ -16723,11 +16723,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 3371;"
+            "text": "<ref id=\"bukhari\">Bukhārī 3371</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 3280"
+            "text": "<ref id=\"bukhari\">Bukhārī 3280</ref>"
           }
         ]
       }
@@ -16788,11 +16788,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 2202;"
+            "text": "<ref id=\"muslim\">Muslim 2202</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 2080"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 2080</ref>"
           }
         ]
       }
@@ -16906,7 +16906,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 3892"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3892</ref>"
           }
         ]
       }
@@ -16963,7 +16963,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 5743"
+            "text": "<ref id=\"bukhari\">Bukhārī 5743</ref>"
           }
         ]
       }
@@ -17020,7 +17020,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2186"
+            "text": "<ref id=\"muslim\">Muslim 2186</ref>"
           }
         ]
       }
@@ -17077,7 +17077,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2194"
+            "text": "<ref id=\"muslim\">Muslim 2194</ref>"
           }
         ]
       }
@@ -17142,7 +17142,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 2083"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 2083</ref>"
           }
         ]
       }
@@ -17207,7 +17207,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 3616"
+            "text": "<ref id=\"bukhari\">Bukhārī 3616</ref>"
           }
         ]
       }
@@ -17499,7 +17499,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6317, 7499"
+            "text": "<ref id=\"bukhari\">Bukhārī 6317</ref>, 7499"
           }
         ]
       }
@@ -17625,7 +17625,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2713"
+            "text": "<ref id=\"muslim\">Muslim 2713</ref>"
           }
         ]
       }
@@ -17690,7 +17690,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 847"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 847</ref>"
           }
         ]
       }
@@ -17941,7 +17941,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 931"
+            "text": "<ref id=\"nasai\">Nasā’ī 931</ref>"
           }
         ]
       }
@@ -18132,7 +18132,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 775"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 775</ref>"
           }
         ]
       }
@@ -18197,7 +18197,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6682, Muslim 2694"
+            "text": "<ref id=\"bukhari\">Bukhārī 6682</ref>, <ref id=\"muslim\">Muslim 2694</ref>"
           }
         ]
       }
@@ -18262,7 +18262,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 2140, Abū Dāwūd 1503;"
+            "text": "<ref id=\"muslim\">Muslim 2140</ref>, <ref id=\"abu_dawud\">Abū Dāwūd 1503</ref>;"
           },
           {
             "type": "bullet",
@@ -18331,7 +18331,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Nasā’ī 1132;"
+            "text": "<ref id=\"nasai\">Nasā’ī 1132</ref>;"
           },
           {
             "type": "bullet",
@@ -18392,7 +18392,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 487"
+            "text": "<ref id=\"muslim\">Muslim 487</ref>"
           }
         ]
       }
@@ -18449,7 +18449,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 601"
+            "text": "<ref id=\"muslim\">Muslim 601</ref>"
           }
         ]
       }
@@ -18571,7 +18571,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Ibn Mājah 3878;"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 3878</ref>;"
           },
           {
             "type": "bullet",
@@ -18632,7 +18632,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 6345, Muslim 2730;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6345</ref>, <ref id=\"muslim\">Muslim 2730</ref>;"
           },
           {
             "type": "bullet",
@@ -18818,11 +18818,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 1427, Tirmidhi 3566, Ibn Majah 1179;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1427</ref>, <ref id=\"tirmidhi\">Tirmidhi 3566</ref>, <ref id=\"ibn_majah\">Ibn Majah 1179</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 486"
+            "text": "<ref id=\"muslim\">Muslim 486</ref>"
           }
         ]
       }
@@ -18952,7 +18952,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3475"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3475</ref>"
           }
         ]
       }
@@ -19017,7 +19017,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1495"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1495</ref>"
           }
         ]
       }
@@ -19074,7 +19074,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 3370"
+            "text": "<ref id=\"bukhari\">Bukhārī 3370</ref>"
           }
         ]
       }
@@ -19191,7 +19191,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 3369"
+            "text": "<ref id=\"bukhari\">Bukhārī 3369</ref>"
           }
         ]
       }
@@ -19248,7 +19248,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 405"
+            "text": "<ref id=\"muslim\">Muslim 405</ref>"
           }
         ]
       }
@@ -20542,11 +20542,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 4522;"
+            "text": "<ref id=\"bukhari\">Bukhārī 4522</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 2690"
+            "text": "<ref id=\"muslim\">Muslim 2690</ref>"
           }
         ]
       }
@@ -21825,11 +21825,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 6306;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6306</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 7373;"
+            "text": "<ref id=\"bukhari\">Bukhārī 7373</ref>;"
           },
           {
             "type": "bullet",
@@ -21954,7 +21954,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 771"
+            "text": "<ref id=\"muslim\">Muslim 771</ref>"
           }
         ]
       }
@@ -22011,7 +22011,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2719"
+            "text": "<ref id=\"muslim\">Muslim 2719</ref>"
           }
         ]
       }
@@ -22068,7 +22068,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3513"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3513</ref>"
           }
         ]
       }
@@ -22182,7 +22182,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 483"
+            "text": "<ref id=\"muslim\">Muslim 483</ref>"
           }
         ]
       }
@@ -22247,7 +22247,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 834"
+            "text": "<ref id=\"bukhari\">Bukhārī 834</ref>"
           }
         ]
       }
@@ -22304,7 +22304,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 850"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 850</ref>"
           }
         ]
       }
@@ -22361,7 +22361,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 744, Muslim 598"
+            "text": "<ref id=\"bukhari\">Bukhārī 744</ref>, <ref id=\"muslim\">Muslim 598</ref>"
           }
         ]
       }
@@ -22560,11 +22560,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 2790;"
+            "text": "<ref id=\"bukhari\">Bukhārī 2790</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 2530"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 2530</ref>"
           }
         ]
       }
@@ -22621,7 +22621,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 5519"
+            "text": "<ref id=\"nasai\">Nasā’ī 5519</ref>"
           }
         ]
       }
@@ -22686,7 +22686,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 588"
+            "text": "<ref id=\"muslim\">Muslim 588</ref>"
           }
         ]
       }
@@ -22743,7 +22743,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5085"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5085</ref>"
           }
         ]
       }
@@ -22868,7 +22868,7 @@
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 103"
+            "text": "<ref id=\"bukhari\">Bukhārī 103</ref>"
           }
         ]
       }
@@ -23046,7 +23046,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 1909;"
+            "text": "<ref id=\"muslim\">Muslim 1909</ref>;"
           },
           {
             "type": "bullet",
@@ -23238,7 +23238,7 @@
           },
           {
             "type": "bullet",
-            "text": "Tirmidhi 3544"
+            "text": "<ref id=\"tirmidhi\">Tirmidhi 3544</ref>"
           }
         ]
       }
@@ -23415,7 +23415,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3522"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3522</ref>"
           }
         ]
       }
@@ -23480,7 +23480,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2654"
+            "text": "<ref id=\"muslim\">Muslim 2654</ref>"
           }
         ]
       }
@@ -23794,11 +23794,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5074;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5074</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 3557"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3557</ref>"
           }
         ]
       }
@@ -23855,7 +23855,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3551"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3551</ref>"
           }
         ]
       }
@@ -23912,7 +23912,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1522"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1522</ref>"
           }
         ]
       }
@@ -23981,7 +23981,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3235"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3235</ref>"
           }
         ]
       }
@@ -24038,7 +24038,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3491"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3491</ref>"
           }
         ]
       }
@@ -24103,7 +24103,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 1305"
+            "text": "<ref id=\"nasai\">Nasā’ī 1305</ref>"
           }
         ]
       }
@@ -24293,7 +24293,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 763"
+            "text": "<ref id=\"muslim\">Muslim 763</ref>"
           }
         ]
       }
@@ -24415,7 +24415,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2720"
+            "text": "<ref id=\"muslim\">Muslim 2720</ref>"
           }
         ]
       }
@@ -24472,7 +24472,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3502"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3502</ref>"
           }
         ]
       }
@@ -24529,7 +24529,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1425"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1425</ref>"
           }
         ]
       }
@@ -24586,7 +24586,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 770"
+            "text": "<ref id=\"muslim\">Muslim 770</ref>"
           }
         ]
       }
@@ -24643,7 +24643,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2721, Tirmidhi 3489"
+            "text": "<ref id=\"muslim\">Muslim 2721</ref>, <ref id=\"tirmidhi\">Tirmidhi 3489</ref>"
           }
         ]
       }
@@ -24708,7 +24708,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2725"
+            "text": "<ref id=\"muslim\">Muslim 2725</ref>"
           }
         ]
       }
@@ -24773,7 +24773,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3483"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3483</ref>"
           }
         ]
       }
@@ -24830,7 +24830,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2717"
+            "text": "<ref id=\"muslim\">Muslim 2717</ref>"
           }
         ]
       }
@@ -24891,11 +24891,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 143;"
+            "text": "<ref id=\"bukhari\">Bukhārī 143</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 75"
+            "text": "<ref id=\"bukhari\">Bukhārī 75</ref>"
           }
         ]
       }
@@ -24960,7 +24960,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3599"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3599</ref>"
           }
         ]
       }
@@ -25017,7 +25017,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Ibn Mājah 925"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 925</ref>"
           }
         ]
       }
@@ -25082,7 +25082,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2722"
+            "text": "<ref id=\"muslim\">Muslim 2722</ref>"
           }
         ]
       }
@@ -25196,7 +25196,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1549"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1549</ref>"
           }
         ]
       }
@@ -25318,7 +25318,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6370"
+            "text": "<ref id=\"bukhari\">Bukhārī 6370</ref>"
           }
         ]
       }
@@ -25427,7 +25427,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 5531"
+            "text": "<ref id=\"nasai\">Nasā’ī 5531</ref>"
           }
         ]
       }
@@ -25492,7 +25492,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2716"
+            "text": "<ref id=\"muslim\">Muslim 2716</ref>"
           }
         ]
       }
@@ -25549,7 +25549,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3492"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3492</ref>"
           }
         ]
       }
@@ -25606,7 +25606,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3591"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3591</ref>"
           }
         ]
       }
@@ -25663,7 +25663,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2739, Abū Dāwūd 1545"
+            "text": "<ref id=\"muslim\">Muslim 2739</ref>, <ref id=\"abu_dawud\">Abū Dāwūd 1545</ref>"
           }
         ]
       }
@@ -25720,7 +25720,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Nasā’ī 5468"
+            "text": "<ref id=\"nasai\">Nasā’ī 5468</ref>"
           }
         ]
       }
@@ -25891,7 +25891,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6347"
+            "text": "<ref id=\"bukhari\">Bukhārī 6347</ref>"
           }
         ]
       }
@@ -26018,7 +26018,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1555"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1555</ref>"
           }
         ]
       }
@@ -26075,7 +26075,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1544"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1544</ref>"
           }
         ]
       }
@@ -26140,7 +26140,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3563"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3563</ref>"
           }
         ]
       }
@@ -26318,7 +26318,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3173"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3173</ref>"
           }
         ]
       }
@@ -26444,11 +26444,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 2601;"
+            "text": "<ref id=\"muslim\">Muslim 2601</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6000"
+            "text": "<ref id=\"bukhari\">Bukhārī 6000</ref>"
           }
         ]
       }
@@ -26557,7 +26557,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3521"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3521</ref>"
           }
         ]
       }
@@ -27254,11 +27254,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 6306;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6306</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 7373;"
+            "text": "<ref id=\"bukhari\">Bukhārī 7373</ref>;"
           },
           {
             "type": "bullet",
@@ -27374,7 +27374,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 771"
+            "text": "<ref id=\"muslim\">Muslim 771</ref>"
           }
         ]
       }
@@ -27426,7 +27426,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2719"
+            "text": "<ref id=\"muslim\">Muslim 2719</ref>"
           }
         ]
       }
@@ -27478,7 +27478,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3513"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3513</ref>"
           }
         ]
       }
@@ -27582,7 +27582,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 483"
+            "text": "<ref id=\"muslim\">Muslim 483</ref>"
           }
         ]
       }
@@ -27642,7 +27642,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 834"
+            "text": "<ref id=\"bukhari\">Bukhārī 834</ref>"
           }
         ]
       }
@@ -27694,7 +27694,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 850"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 850</ref>"
           }
         ]
       }
@@ -27746,7 +27746,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 744, Muslim 598"
+            "text": "<ref id=\"bukhari\">Bukhārī 744</ref>, <ref id=\"muslim\">Muslim 598</ref>"
           }
         ]
       }
@@ -27871,7 +27871,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Ibn Mājah 3803, Ibn al-Sunnī 378"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 3803</ref>, Ibn al-Sunnī 378"
           }
         ]
       }
@@ -27936,7 +27936,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2664"
+            "text": "<ref id=\"muslim\">Muslim 2664</ref>"
           }
         ]
       }
@@ -28058,7 +28058,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 918"
+            "text": "<ref id=\"muslim\">Muslim 918</ref>"
           }
         ]
       }
@@ -28180,7 +28180,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6345, Muslim 2730"
+            "text": "<ref id=\"bukhari\">Bukhārī 6345</ref>, <ref id=\"muslim\">Muslim 2730</ref>"
           }
         ]
       }
@@ -28289,7 +28289,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 4563"
+            "text": "<ref id=\"bukhari\">Bukhārī 4563</ref>"
           }
         ]
       }
@@ -28346,7 +28346,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1537"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1537</ref>"
           }
         ]
       }
@@ -28403,7 +28403,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 2632"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 2632</ref>"
           }
         ]
       }
@@ -28460,7 +28460,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1525"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1525</ref>"
           }
         ]
       }
@@ -28590,7 +28590,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 3025"
+            "text": "<ref id=\"bukhari\">Bukhārī 3025</ref>"
           }
         ]
       }
@@ -28647,7 +28647,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 3346"
+            "text": "<ref id=\"bukhari\">Bukhārī 3346</ref>"
           }
         ]
       }
@@ -28756,7 +28756,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 4564"
+            "text": "<ref id=\"bukhari\">Bukhārī 4564</ref>"
           }
         ]
       }
@@ -28813,7 +28813,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 5671, Muslim 2680"
+            "text": "<ref id=\"bukhari\">Bukhārī 5671</ref>, <ref id=\"muslim\">Muslim 2680</ref>"
           }
         ]
       }
@@ -28899,7 +28899,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Tirmidhī 3505;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3505</ref>;"
           },
           {
             "type": "bullet",
@@ -29017,7 +29017,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Ibn Mājah 3803, Ibn al-Sunnī 378"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 3803</ref>, Ibn al-Sunnī 378"
           }
         ]
       }
@@ -29094,7 +29094,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 4099, Muslim 1805"
+            "text": "<ref id=\"bukhari\">Bukhārī 4099</ref>, <ref id=\"muslim\">Muslim 1805</ref>"
           }
         ]
       }
@@ -29183,15 +29183,15 @@
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 5776, Muslim 2224;"
+            "text": "<ref id=\"bukhari\">Bukhārī 5776</ref>, <ref id=\"muslim\">Muslim 2224</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 2223;"
+            "text": "<ref id=\"muslim\">Muslim 2223</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī, Muslim 2220;"
+            "text": "Bukhārī, <ref id=\"muslim\">Muslim 2220</ref>;"
           },
           {
             "type": "bullet",
@@ -29207,7 +29207,7 @@
           },
           {
             "type": "bullet",
-            "text": "Abu Dawud 3917"
+            "text": "<ref id=\"abu_dawud\">Abu Dawud 3917</ref>"
           }
         ]
       }
@@ -29264,7 +29264,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3522"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3522</ref>"
           }
         ]
       }
@@ -29406,7 +29406,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5110"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5110</ref>"
           }
         ]
       }
@@ -29532,11 +29532,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 588;"
+            "text": "<ref id=\"muslim\">Muslim 588</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 809"
+            "text": "<ref id=\"muslim\">Muslim 809</ref>"
           }
         ]
       }
@@ -29583,7 +29583,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 809"
+            "text": "<ref id=\"muslim\">Muslim 809</ref>"
           }
         ]
       }
@@ -29668,19 +29668,19 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 6224;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6224</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6223;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6223</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6221;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6221</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 2162"
+            "text": "<ref id=\"muslim\">Muslim 2162</ref>"
           }
         ]
       }
@@ -29741,7 +29741,7 @@
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6224"
+            "text": "<ref id=\"bukhari\">Bukhārī 6224</ref>"
           }
         ]
       }
@@ -29806,11 +29806,11 @@
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6224;"
+            "text": "<ref id=\"bukhari\">Bukhārī 6224</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5038"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5038</ref>"
           }
         ]
       }
@@ -29931,27 +29931,27 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5195;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5195</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 12;"
+            "text": "<ref id=\"bukhari\">Bukhārī 12</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 3326;"
+            "text": "<ref id=\"bukhari\">Bukhārī 3326</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 1239;"
+            "text": "<ref id=\"bukhari\">Bukhārī 1239</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 54;"
+            "text": "<ref id=\"muslim\">Muslim 54</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 2487"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 2487</ref>"
           }
         ]
       }
@@ -30008,7 +30008,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 2036"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 2036</ref>"
           }
         ]
       }
@@ -30073,7 +30073,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5125;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5125</ref>;"
           },
           {
             "type": "bullet",
@@ -30150,11 +30150,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Bukhārī 1032;"
+            "text": "<ref id=\"bukhari\">Bukhārī 1032</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 898;"
+            "text": "<ref id=\"muslim\">Muslim 898</ref>;"
           },
           {
             "type": "bullet",
@@ -30223,7 +30223,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 846, Muslim 71"
+            "text": "<ref id=\"bukhari\">Bukhārī 846</ref>, <ref id=\"muslim\">Muslim 71</ref>"
           }
         ]
       }
@@ -30280,7 +30280,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1169"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1169</ref>"
           }
         ]
       }
@@ -30337,7 +30337,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1169"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1169</ref>"
           }
         ]
       }
@@ -30398,7 +30398,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 1013"
+            "text": "<ref id=\"bukhari\">Bukhārī 1013</ref>"
           }
         ]
       }
@@ -30467,7 +30467,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1176"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1176</ref>"
           }
         ]
       }
@@ -30540,7 +30540,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 1014"
+            "text": "<ref id=\"bukhari\">Bukhārī 1014</ref>"
           }
         ]
       }
@@ -30658,7 +30658,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 899"
+            "text": "<ref id=\"muslim\">Muslim 899</ref>"
           }
         ]
       }
@@ -30767,7 +30767,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3451"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3451</ref>"
           }
         ]
       }
@@ -30824,7 +30824,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 1373"
+            "text": "<ref id=\"muslim\">Muslim 1373</ref>"
           }
         ]
       }
@@ -30889,7 +30889,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5103"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5103</ref>"
           }
         ]
       }
@@ -30954,7 +30954,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5103"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5103</ref>"
           }
         ]
       }
@@ -31011,7 +31011,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 5671, Muslim 2680"
+            "text": "<ref id=\"bukhari\">Bukhārī 5671</ref>, <ref id=\"muslim\">Muslim 2680</ref>"
           }
         ]
       }
@@ -31076,11 +31076,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Muslim 916;"
+            "text": "<ref id=\"muslim\">Muslim 916</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 3116"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3116</ref>"
           }
         ]
       }
@@ -31137,7 +31137,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 4440"
+            "text": "<ref id=\"bukhari\">Bukhārī 4440</ref>"
           }
         ]
       }
@@ -31197,7 +31197,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3430"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3430</ref>"
           }
         ]
       }
@@ -31258,7 +31258,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 920"
+            "text": "<ref id=\"muslim\">Muslim 920</ref>"
           }
         ]
       }
@@ -31319,7 +31319,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 919"
+            "text": "<ref id=\"muslim\">Muslim 919</ref>"
           }
         ]
       }
@@ -31392,7 +31392,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 918"
+            "text": "<ref id=\"muslim\">Muslim 918</ref>"
           }
         ]
       }
@@ -31457,7 +31457,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 1284"
+            "text": "<ref id=\"bukhari\">Bukhārī 1284</ref>"
           }
         ]
       }
@@ -31514,7 +31514,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 963"
+            "text": "<ref id=\"muslim\">Muslim 963</ref>"
           }
         ]
       }
@@ -31571,7 +31571,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 3201"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3201</ref>"
           }
         ]
       }
@@ -31628,7 +31628,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Ibn Mājah 1499"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 1499</ref>"
           }
         ]
       }
@@ -31685,7 +31685,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 3200"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3200</ref>"
           }
         ]
       }
@@ -31798,11 +31798,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Ibn Mājah 1547;"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 1547</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Ibn Mājah 1569, Aḥmad 1240"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 1569</ref>, Aḥmad 1240"
           }
         ]
       }
@@ -31859,7 +31859,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 1053"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 1053</ref>"
           }
         ]
       }
@@ -31916,7 +31916,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 3213"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3213</ref>"
           }
         ]
       }
@@ -31973,7 +31973,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 1342"
+            "text": "<ref id=\"muslim\">Muslim 1342</ref>"
           }
         ]
       }
@@ -32030,7 +32030,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 2602"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 2602</ref>"
           }
         ]
       }
@@ -32134,7 +32134,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2708"
+            "text": "<ref id=\"muslim\">Muslim 2708</ref>"
           }
         ]
       }
@@ -32248,7 +32248,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Ibn Mājah 2825"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 2825</ref>"
           }
         ]
       }
@@ -32309,7 +32309,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Tirmidhī 3443;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3443</ref>;"
           },
           {
             "type": "bullet",
@@ -32378,7 +32378,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3444"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3444</ref>"
           }
         ]
       }
@@ -32435,7 +32435,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3445"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3445</ref>"
           }
         ]
       }
@@ -32549,7 +32549,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 2603"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 2603</ref>"
           }
         ]
       }
@@ -32606,7 +32606,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 3036"
+            "text": "<ref id=\"bukhari\">Bukhārī 3036</ref>"
           }
         ]
       }
@@ -32658,7 +32658,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 7075"
+            "text": "<ref id=\"muslim\">Muslim 7075</ref>"
           }
         ]
       }
@@ -32731,15 +32731,15 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 3767, Tirmidhī 1858;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3767</ref>, <ref id=\"tirmidhi\">Tirmidhī 1858</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 2018;"
+            "text": "<ref id=\"muslim\">Muslim 2018</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 1858"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 1858</ref>"
           }
         ]
       }
@@ -32804,7 +32804,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3455"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3455</ref>"
           }
         ]
       }
@@ -32865,11 +32865,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abu Dawud 3767, Tirmidhī 1858;"
+            "text": "<ref id=\"abu_dawud\">Abu Dawud 3767</ref>, <ref id=\"tirmidhi\">Tirmidhī 1858</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 3768"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3768</ref>"
           }
         ]
       }
@@ -32926,7 +32926,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 4023 Tirmidhī 3458, Ibn Mājah 3285"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 4023</ref> <ref id=\"tirmidhi\">Tirmidhī 3458</ref>, <ref id=\"ibn_majah\">Ibn Mājah 3285</ref>"
           }
         ]
       }
@@ -32983,7 +32983,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Composite: Bukhārī 5458, Tirmidhī 3456"
+            "text": "Composite: <ref id=\"bukhari\">Bukhārī 5458</ref>, <ref id=\"tirmidhi\">Tirmidhī 3456</ref>"
           }
         ]
       }
@@ -33040,7 +33040,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 5459"
+            "text": "<ref id=\"bukhari\">Bukhārī 5459</ref>"
           }
         ]
       }
@@ -33097,7 +33097,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 3850, Tirmidhī 3547"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3850</ref>, <ref id=\"tirmidhi\">Tirmidhī 3547</ref>"
           }
         ]
       }
@@ -33276,7 +33276,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 3851"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3851</ref>"
           }
         ]
       }
@@ -33337,7 +33337,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3455"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3455</ref>"
           }
         ]
       }
@@ -33394,7 +33394,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2055"
+            "text": "<ref id=\"muslim\">Muslim 2055</ref>"
           }
         ]
       }
@@ -33463,11 +33463,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 3854, Ibn Mājah 1747;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3854</ref>, <ref id=\"ibn_majah\">Ibn Mājah 1747</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 3853"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 3853</ref>"
           }
         ]
       }
@@ -33528,7 +33528,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 2042"
+            "text": "<ref id=\"muslim\">Muslim 2042</ref>"
           }
         ]
       }
@@ -33609,7 +33609,7 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 2357;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 2357</ref>;"
           },
           {
             "type": "bullet",
@@ -33674,7 +33674,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 2358"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 2358</ref>"
           }
         ]
       }
@@ -33731,7 +33731,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 1516 Tirmidhī 3434"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 1516</ref> <ref id=\"tirmidhi\">Tirmidhī 3434</ref>"
           }
         ]
       }
@@ -33788,7 +33788,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3502"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3502</ref>"
           }
         ]
       }
@@ -33853,7 +33853,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3433"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3433</ref>"
           }
         ]
       }
@@ -33979,7 +33979,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6382"
+            "text": "<ref id=\"bukhari\">Bukhārī 6382</ref>"
           }
         ]
       }
@@ -34036,7 +34036,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 386"
+            "text": "<ref id=\"muslim\">Muslim 386</ref>"
           }
         ]
       }
@@ -34101,7 +34101,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Muslim 384"
+            "text": "<ref id=\"muslim\">Muslim 384</ref>"
           }
         ]
       }
@@ -34158,7 +34158,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 614"
+            "text": "<ref id=\"bukhari\">Bukhārī 614</ref>"
           }
         ]
       }
@@ -34223,7 +34223,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6316, Muslim 763"
+            "text": "<ref id=\"bukhari\">Bukhārī 6316</ref>, <ref id=\"muslim\">Muslim 763</ref>"
           }
         ]
       }
@@ -34361,15 +34361,15 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Ibn Mājah 771;"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 771</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 713;"
+            "text": "<ref id=\"muslim\">Muslim 713</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Composite: Ibn al-Sunnī 88, Abū Dawūd 465, Ibn Mājah 771, Muslim 713"
+            "text": "Composite: Ibn al-Sunnī 88, Abū Dawūd 465, <ref id=\"ibn_majah\">Ibn Mājah 771</ref>, <ref id=\"muslim\">Muslim 713</ref>"
           }
         ]
       }
@@ -34426,7 +34426,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Composite: Ibn Mājah 771, Ibn al-Sunnī 88, Muslim 713"
+            "text": "Composite: <ref id=\"ibn_majah\">Ibn Mājah 771</ref>, Ibn al-Sunnī 88, <ref id=\"muslim\">Muslim 713</ref>"
           }
         ]
       }
@@ -34483,7 +34483,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Ibn Mājah 773"
+            "text": "<ref id=\"ibn_majah\">Ibn Mājah 773</ref>"
           }
         ]
       }
@@ -34548,7 +34548,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5095, Tirmidhī 3426"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5095</ref>, <ref id=\"tirmidhi\">Tirmidhī 3426</ref>"
           }
         ]
       }
@@ -34605,7 +34605,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 5094, Tirmidhī 3427"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5094</ref>, <ref id=\"tirmidhi\">Tirmidhī 3427</ref>"
           }
         ]
       }
@@ -34698,15 +34698,15 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 5096;"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 5096</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Muslim 2018;"
+            "text": "<ref id=\"muslim\">Muslim 2018</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Tirmidhī 2698"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 2698</ref>"
           }
         ]
       }
@@ -34787,15 +34787,15 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Tirmidhī 606;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 606</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 142, Muslim 375;"
+            "text": "<ref id=\"bukhari\">Bukhārī 142</ref>, <ref id=\"muslim\">Muslim 375</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Abū Dāwūd 6, Ibn Ḥibbān 1408, Ibn Mājah 296"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 6</ref>, Ibn Ḥibbān 1408, <ref id=\"ibn_majah\">Ibn Mājah 296</ref>"
           }
         ]
       }
@@ -34852,7 +34852,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 30"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 30</ref>"
           }
         ]
       }
@@ -34917,7 +34917,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 101, Ibn Mājah 399"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 101</ref>, <ref id=\"ibn_majah\">Ibn Mājah 399</ref>"
           }
         ]
       }
@@ -34982,7 +34982,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 145, Bayhaqī 250"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 145</ref>, Bayhaqī 250"
           }
         ]
       }
@@ -35047,7 +35047,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 55"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 55</ref>"
           }
         ]
       }
@@ -35229,7 +35229,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 4023"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 4023</ref>"
           }
         ]
       }
@@ -35286,7 +35286,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 1767"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 1767</ref>"
           }
         ]
       }
@@ -35343,7 +35343,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Abū Dāwūd 4020"
+            "text": "<ref id=\"abu_dawud\">Abū Dāwūd 4020</ref>"
           }
         ]
       }
@@ -35415,11 +35415,11 @@
         "reference": [
           {
             "type": "bullet",
-            "text": "Tirmidhī 3528;"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3528</ref>;"
           },
           {
             "type": "bullet",
-            "text": "Bukhārī 6986"
+            "text": "<ref id=\"bukhari\">Bukhārī 6986</ref>"
           }
         ]
       }
@@ -35606,7 +35606,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Tirmidhī 3401"
+            "text": "<ref id=\"tirmidhi\">Tirmidhī 3401</ref>"
           }
         ]
       }
@@ -35663,7 +35663,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 6325"
+            "text": "<ref id=\"bukhari\">Bukhārī 6325</ref>"
           }
         ]
       }
@@ -35791,7 +35791,7 @@
         "reference": [
           {
             "type": "paragraph",
-            "text": "Bukhārī 183"
+            "text": "<ref id=\"bukhari\">Bukhārī 183</ref>"
           }
         ]
       }

@@ -2,7 +2,7 @@
 
 - records: 491
 - source sha256: `fea2dde2d77c798a1eda1fb9c8b9a93c71aadf8f487522873891516bc7eb4e19`
-- canonical sha256: `62692869aec252436dd39e543625a6593ea5fe5afba9cd4264fb4c25b2f86489`
+- canonical sha256: `cc4a6b2544e60e45a2bcff0fe63a037978ea9577c24693a21a8a9a736c1aaef0`
 - issues: {'warning': 119, 'info': 37}
 - semantic-key mismatches: 0
 
