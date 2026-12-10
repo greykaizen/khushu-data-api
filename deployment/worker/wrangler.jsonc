@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "khushu-cdn",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "kv_namespaces": [
+    {
+      "binding": "KHUSHU_SQL_CACHE",
+      "id": "fbc186f335da46fabe8b7a625fba8261"
+    }
+  ],
+  "vars": {
+    "PACKS_MANIFEST_URL": "https://raw.githubusercontent.com/greykaizen/khushu-data-api/main/data/manifest/packs.json",
+    "PACK_URL_TEMPLATE": "https://github.com/greykaizen/khushu-data-api/releases/download/packs-{family}-{version}/{file}",
+    "MIDAD_PACK_BASE_URL": "https://raw.githubusercontent.com/greykaizen/midad/packs",
+    "SQL_CACHE_TTL_SECONDS": "2592000",
+    "MANIFEST_CACHE_TTL_SECONDS": "300"
+  }
+}
